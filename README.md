@@ -1,2 +1,8 @@
-# Weather-Dashboard-Pro
-Weather Dashboard Pro is a stylish meteorological web application designed with a modern glassmorphism interface. Crafted with HTML5, CSS3, and JavaScript to provide instant city weather lookups including temperature, sky conditions, humidity, and wind speed.
+# Weather Dashboard Pro
+
+A high-end, glassmorphism-styled weather application providing instant meteorological data with responsive design.
+
+## Features
+- Glassmorphism UI design.
+- Dynamic data rendering.
+- Responsive layout for mobile and desktop.
