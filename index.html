@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-card">
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name...">
+            <button onclick="getWeather()">Search</button>
+        </div>
+        <div id="weatherDisplay" class="hidden">
+            <h1 id="cityName">Erbil</h1>
+            <div class="temp-container">
+                <span id="temperature">24</span>°C
+            </div>
+            <p id="condition">Partly Cloudy</p>
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span>Humidity</span>
+                    <strong id="humidity">45%</strong>
+                </div>
+                <div class="detail-item">
+                    <span>Wind Speed</span>
+                    <strong id="windSpeed">12 km/h</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
